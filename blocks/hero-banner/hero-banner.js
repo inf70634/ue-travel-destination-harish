@@ -1,4 +1,5 @@
 const CONTENT_PARTS = [
+  'hero-image',
   'hero-eyebrow',
   'hero-title',
   'hero-description',
