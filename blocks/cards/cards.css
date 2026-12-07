@@ -8,6 +8,7 @@
 }
 
 .cards > ul > li {
+  box-sizing: border-box;
   display: flex;
   flex: 1 1 100%;
   flex-direction: column;
@@ -17,6 +18,7 @@
   border-radius: 0.75rem;
   background-color: var(--background-color);
   box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 8%);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
 .cards .cards-card-image {
@@ -42,6 +44,7 @@
   align-items: flex-start;
   gap: 0.75rem;
   padding: 1.25rem;
+  text-align: left;
 }
 
 .cards .cards-card-body > p {
@@ -91,14 +94,27 @@
   background-color: #17533f;
 }
 
-@media (width >= 600px) {
-  .cards > ul > li {
-    flex-basis: calc((100% - 1.5rem) / 2);
+@media (hover: hover) {
+  .cards > ul > li:hover {
+    transform: translateY(-0.25rem);
+    border-color: #f06418;
+    box-shadow: 0 0.9rem 2rem rgb(0 0 0 / 14%);
   }
 }
 
-@media (width >= 900px) {
+.cards > ul > li:focus-within {
+  border-color: #f06418;
+  box-shadow: 0 0 0 3px rgb(240 100 24 / 25%);
+}
+
+@media (prefers-reduced-motion: reduce) {
   .cards > ul > li {
-    flex-basis: calc((100% - 3rem) / 3);
+    transition: none;
+  }
+}
+
+@media (width >= 600px) {
+  .cards > ul > li {
+    flex: 0 0 calc((100% - 3rem) / 3);
   }
 }

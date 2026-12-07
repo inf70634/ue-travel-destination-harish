@@ -41,6 +41,14 @@
             {
               "name": "Cards",
               "value": "cards"
+            },
+            {
+              "name" : "Dark BG",
+              "value" : "dark-bg"
+            },
+            {
+              "name" : "Light BG",
+              "value" : "light-bg"
             }
           ]
         }
