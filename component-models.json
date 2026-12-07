@@ -156,6 +156,10 @@
           {
             "name": "Destination",
             "value": "destination"
+          },
+          {
+            "name": "Planning",
+            "value": "planning"
           }
         ]
       }

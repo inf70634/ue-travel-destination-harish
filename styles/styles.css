@@ -324,6 +324,20 @@ main .section.highlight {
   padding: 40px 0;
 }
 
+/* Destination intro variant */
+main > .section.destination {
+  margin: 0;
+  padding: 2rem 0 1.5rem;
+  background-color: #101b15;
+  color: #f5f1e9;
+}
+
+main > .section.destination > .default-content-wrapper {
+  max-width: 48rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
 /* Section: Explore Region */
 main>.section.explore-region {
   display: flex;
@@ -542,7 +556,7 @@ main > .section.cards.dark-bg {
 }
 
 main > .section.cards.dark-bg > .default-content-wrapper {
-  text-align: center;
+  text-align: left;
 }
 
 main > .section.cards.dark-bg > .default-content-wrapper h2 {
@@ -587,6 +601,39 @@ main > .section.dark-bg .cards .cards-card-body a:any-link {
 main .section.dark-bg:not(.cards) > .default-content-wrapper a:not(.button):any-link,
 main .section.dark-bg:not(.cards) > .columns-wrapper a:not(.button):any-link {
   color: #ffc27a;
+}
+
+main > .section.destination > .default-content-wrapper p.button-wrapper a.button:any-link {
+  border-color: #f5f1e9;
+  background-color: #f5f1e9;
+  color: #101b15;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+main > .section.destination > .default-content-wrapper p.button-wrapper a.button:hover,
+main > .section.destination > .default-content-wrapper p.button-wrapper a.button:focus-visible {
+  transform: translateY(-2px);
+  border-color: #f06418;
+  background-color: #f06418;
+  box-shadow: 0 0.4rem 1rem rgb(0 0 0 / 25%);
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main > .section.destination > .default-content-wrapper p.button-wrapper a.button:any-link {
+    transition: none;
+  }
+
+  main > .section.destination > .default-content-wrapper p.button-wrapper a.button:hover,
+  main > .section.destination > .default-content-wrapper p.button-wrapper a.button:focus-visible {
+    transform: none;
+  }
 }
 
 @media (width >= 900px) {
