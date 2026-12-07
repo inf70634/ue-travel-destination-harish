@@ -1,4 +1,4 @@
-const PARTS = ["hero-image", "hero-title", "hero-cta-primary"];
+const PARTS = ['hero-image', 'hero-title', 'hero-cta-primary'];
 
 export default function decorate(block) {
   [...block.children].forEach((row, index) => {
