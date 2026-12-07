@@ -24,14 +24,14 @@
           "component": "reference",
           "valueType": "string",
           "name": "image",
-          "label": "Image",
+          "label": "Hero Image",
           "multi": false
         },
         {
           "component": "text",
           "valueType": "string",
           "name": "imageAlt",
-          "label": "Alt",
+          "label": "Hero Image Alt Text",
           "value": ""
         },
         {
@@ -42,9 +42,9 @@
         },
         {
           "component": "text",
-          "name": "text",
+          "name": "text_title",
           "value": "",
-          "label": "Text",
+          "label": "Title",
           "valueType": "string"
         },
         {
