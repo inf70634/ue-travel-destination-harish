@@ -154,6 +154,10 @@
             "value": "light-bg"
           },
           {
+            "name": "Regional",
+            "value": "regional"
+          },
+          {
             "name": "Destination",
             "value": "destination"
           },
