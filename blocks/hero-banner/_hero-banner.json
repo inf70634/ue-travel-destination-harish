@@ -37,7 +37,7 @@
         {
           "component": "text",
           "valueType": "string",
-          "name": "eyebrow",
+          "name": "text_eyebrow",
           "label": "Eyebrow"
         },
         {
@@ -50,19 +50,19 @@
         {
           "component": "richtext",
           "valueType": "string",
-          "name": "description",
+          "name": "text_description",
           "label": "Description"
         },
         {
           "component": "text",
           "valueType": "string",
-          "name": "primaryCtaLabel",
+          "name": "text_primaryCtaLabel",
           "label": "Primary CTA Label"
         },
         {
           "component": "text",
           "valueType": "string",
-          "name": "secondaryCtaLabel",
+          "name": "text_secondaryCtaLabel",
           "label": "Secondary CTA Label"
         }
       ]

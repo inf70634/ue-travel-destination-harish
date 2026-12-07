@@ -1,5 +1,4 @@
-const PARTS = [
-  'hero-image',
+const CONTENT_PARTS = [
   'hero-eyebrow',
   'hero-title',
   'hero-description',
@@ -12,7 +11,15 @@ const PARTS = [
  * @param {Element} block The block element
  */
 export default function decorate(block) {
-  [...block.children].forEach((row, index) => {
-    if (PARTS[index]) row.classList.add(PARTS[index]);
-  });
+  const [imageRow, contentRow] = [...block.children];
+
+  imageRow?.classList.add('hero-image');
+  contentRow?.classList.add('hero-content');
+
+  const content = contentRow?.firstElementChild;
+  if (content) {
+    [...content.children].forEach((part, index) => {
+      if (CONTENT_PARTS[index]) part.classList.add(CONTENT_PARTS[index]);
+    });
+  }
 }

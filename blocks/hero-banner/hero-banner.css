@@ -41,7 +41,18 @@
   max-width: 760px;
 }
 
-.hero-banner > div p {
+.hero-banner .hero-content,
+.hero-banner .hero-content > div {
+  display: contents;
+}
+
+.hero-banner .hero-content > div > * {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+}
+
+.hero-banner p {
   margin: 0;
 }
 
