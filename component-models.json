@@ -152,6 +152,10 @@
           {
             "name": "Light BG",
             "value": "light-bg"
+          },
+          {
+            "name": "Destination",
+            "value": "destination"
           }
         ]
       }
