@@ -37,6 +37,10 @@
             {
               "name": "Explore Region",
               "value": "explore-region"
+            },
+            {
+              "name": "Cards",
+              "value": "cards"
             }
           ]
         }
