@@ -477,7 +477,12 @@ main .section.light-bg {
 main .section.light-bg > .default-content-wrapper {
   max-width: 48rem;
   margin: 0 auto;
-  text-align: center;
+  text-align: left;
+}
+
+main > .section.cards.dark-bg > .default-content-wrapper,
+main > .section.cards.planning > .default-content-wrapper {
+  text-align: left;
 }
 
 main .section.light-bg > .default-content-wrapper a:not(.button):any-link,
@@ -485,16 +490,22 @@ main .section.light-bg > .columns-wrapper a:not(.button):any-link {
   color: #0c362a;
 }
 
-main .section.dark-bg:not(.cards) > .default-content-wrapper {
+main .section.dark-bg:not(.cards, .planning, .destination) > .default-content-wrapper {
   max-width: 48rem;
   margin: 0 auto;
+  text-align: left;
+}
+
+main .section.light-bg > .columns-wrapper .columns {
   text-align: center;
 }
 
-main .section.light-bg > .default-content-wrapper p.button-wrapper {
-  display: flex;
-  flex-direction: column;
+main .section.light-bg > .columns-wrapper .columns p.button-wrapper {
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  margin: 0.5rem 0.4rem;
   gap: 0.75rem;
 }
 
@@ -550,49 +561,65 @@ main > .section.cards > .cards-wrapper {
   padding: 0 1.25rem;
 }
 
-main > .section.cards.dark-bg {
+main > .section.cards.dark-bg,
+main > .section.cards.planning {
   background-color: #101b15;
   color: #f5f1e9;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper {
+main > .section.cards.dark-bg > .cards-wrapper,
+main > .section.cards.planning > .cards-wrapper {
   text-align: left;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper h2 {
+main > .section.cards.dark-bg .cards > ul,
+main > .section.cards.planning .cards > ul {
+  justify-content: flex-start;
+}
+
+main > .section.cards.dark-bg > .default-content-wrapper h2,
+main > .section.cards.planning > .default-content-wrapper h2 {
   color: #f5f1e9;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper h3 {
+main > .section.cards.dark-bg > .default-content-wrapper h3,
+main > .section.cards.planning > .default-content-wrapper h3 {
   text-align: left;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper p {
+main > .section.cards.dark-bg > .default-content-wrapper p,
+main > .section.cards.planning > .default-content-wrapper p {
   color: #d3d8d1;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper a.button.primary:any-link {
+main > .section.cards.dark-bg > .default-content-wrapper a.button.primary:any-link,
+main > .section.cards.planning > .default-content-wrapper a.button.primary:any-link {
   border-color: #f5f1e9;
   background-color: #f5f1e9;
   color: #101b15;
 }
 
-main > .section.dark-bg .cards > ul > li {
+main > .section.dark-bg .cards > ul > li,
+main > .section.planning .cards > ul > li {
   border-color: #2b3c31;
   background-color: #17251e;
   box-shadow: none;
 }
 
-main > .section.dark-bg .cards .cards-card-body > p {
+main > .section.dark-bg .cards .cards-card-body > p,
+main > .section.planning .cards .cards-card-body > p {
   color: #d3d8d1;
 }
 
 main > .section.dark-bg .cards .cards-card-body h3,
-main > .section.dark-bg .cards .cards-card-body h4 {
+main > .section.dark-bg .cards .cards-card-body h4,
+main > .section.planning .cards .cards-card-body h3,
+main > .section.planning .cards .cards-card-body h4 {
   color: #f5f1e9;
 }
 
-main > .section.dark-bg .cards .cards-card-body a:any-link {
+main > .section.dark-bg .cards .cards-card-body a:any-link,
+main > .section.planning .cards .cards-card-body a:any-link {
   border-color: #f06418;
   background-color: #f06418;
   color: #101b15;
