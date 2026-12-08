@@ -1,5 +1,7 @@
 footer {
-  background-color: var(--light-color);
+  border-top: 4px solid #f06418;
+  background-color: #101b15;
+  color: #f5f1e9;
   font-size: var(--body-font-size-xs);
 }
 
@@ -9,12 +11,122 @@ footer .footer > div {
   padding: 40px 24px 24px;
 }
 
+footer .footer h2,
+footer .footer h3,
+footer .footer h4 {
+  color: #f5f1e9;
+}
+
 footer .footer p {
   margin: 0;
+  color: #d3d8d1;
+}
+
+footer .footer a:any-link {
+  color: #d3d8d1;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+footer .footer a:hover,
+footer .footer a:focus-visible {
+  color: #ffc27a;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+footer .footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+footer .footer li {
+  color: #d3d8d1;
+  line-height: 1.6;
+}
+
+footer .footer li + li {
+  margin-top: 0.5rem;
+}
+
+footer .footer p:has(> a > .icon) {
+  display: inline-flex;
+  margin: 0 0.5rem 0.5rem 0;
+  vertical-align: middle;
+}
+
+footer .footer .columns > div > div:has(> p > a > .icon) {
+  text-align: right;
+}
+
+footer .footer a:has(> .icon) {
+  display: inline-flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #536257;
+  border-radius: 50%;
+  background-color: #f5f1e9;
+  color: #101b15;
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+footer .footer a:has(> .icon) .icon,
+footer .footer a:has(> .icon) .icon img {
+  display: block;
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+footer .footer a:has(> .icon):hover,
+footer .footer a:has(> .icon):focus-visible {
+  transform: translateY(-2px);
+  border-color: #f06418;
+  background-color: #ffc27a;
+  color: #101b15;
+  text-decoration: none;
+}
+
+footer .footer .columns > div > div:first-child img {
+  display: block;
+  width: 7rem;
+  max-height: 2.75rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+footer .footer .section {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+footer .footer .section:last-child {
+  margin-top: 2rem;
+  border-top: 1px solid #334239;
+  padding-top: 1rem;
+}
+
+footer .footer .section:last-child p {
+  font-size: 0.8rem;
 }
 
 @media (width >= 900px) {
   footer .footer > div {
     padding: 40px 32px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  footer .footer a:any-link,
+  footer .footer a:has(> .icon) {
+    transition: none;
+  }
+
+  footer .footer a:has(> .icon):hover,
+  footer .footer a:has(> .icon):focus-visible {
+    transform: none;
   }
 }

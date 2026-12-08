@@ -83,7 +83,8 @@
 .hero-title p,
 .hero-eyebrow p,
 .hero-description p,
-.hero-cta-primary p {
+.hero-cta-primary p ,
+.hero-cta-secondary p {
   margin: 0;
 }
 
@@ -102,48 +103,53 @@
   line-height: 1.6;
 }
 
-.hero-cta-primary {
-  display: inline-flex;
-  width: max-content;
-  max-width: 100%;
-  align-items: center;
-  justify-content: center;
-  margin-top: 0.5rem;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  padding: 0.8rem 1.4rem;
-  color: #142a36;
-  background-color: #fff;
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.25;
-  text-align: center;
-  cursor: pointer;
-}
-
+.hero-cta-primary,
 .hero-cta-secondary {
   display: inline-flex;
   width: max-content;
   max-width: 100%;
   align-items: center;
   justify-content: center;
-  border: 1px solid rgb(255 255 255 / 75%);
+  border: 1px solid transparent;
   border-radius: 999px;
   padding: 0.8rem 1.4rem;
-  color: #fff;
-  background-color: transparent;
+  color: #142a36;
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.25;
   text-align: center;
   cursor: pointer;
-  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  transition: background-color 180ms ease;
+}
+
+.hero-cta-primary {
+  margin-top: 0.5rem;
+  background-color: #fff;
+}
+
+.hero-cta-primary:hover,
+.hero-cta-primary:focus-within {
+  background-color: #f06418;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.hero-cta-group .hero-cta-primary {
+  margin-top: 0;
+}
+
+.hero-cta-secondary {
+  background-color: #f06418;
 }
 
 .hero-cta-secondary:hover,
 .hero-cta-secondary:focus-within {
-  border-color: #fff;
-  color: #142a36;
   background-color: #fff;
 }
 
