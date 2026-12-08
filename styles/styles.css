@@ -40,6 +40,26 @@
   --nav-height: 64px;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+main :target {
+  scroll-margin-top: 1rem;
+}
+
+@media (width < 900px) {
+  main :target {
+    scroll-margin-top: calc(var(--nav-height) + 1rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 /* fallback fonts */
 @font-face {
   font-family: roboto-condensed-fallback;

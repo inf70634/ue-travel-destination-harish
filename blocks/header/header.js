@@ -149,6 +149,17 @@ export default async function decorate(block) {
         }
       });
     });
+
+    navSections.querySelectorAll('a[href*="#"]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const url = new URL(link.href);
+        if (!isDesktop.matches
+          && url.pathname === window.location.pathname
+          && url.search === window.location.search) {
+          toggleMenu(nav, navSections, false);
+        }
+      });
+    });
   }
 
   // hamburger for mobile

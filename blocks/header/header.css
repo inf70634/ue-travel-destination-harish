@@ -270,3 +270,36 @@ header nav .nav-sections ul > li > ul > li {
 header nav .nav-tools {
   grid-area: tools;
 }
+
+@media (width < 600px) {
+  header nav {
+    gap: 0 8px;
+    padding: 0 12px;
+  }
+
+  header .nav-brand {
+    flex-basis: clamp(5rem, 27vw, 6rem);
+  }
+
+  header nav .nav-brand img {
+    width: clamp(5rem, 27vw, 6rem);
+  }
+
+  header nav .nav-tools {
+    min-width: 0;
+    justify-self: end;
+  }
+
+  header nav .nav-tools a.button:any-link {
+    max-width: 100%;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (width < 360px) {
+  header nav .nav-tools a.button:any-link {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.7rem;
+  }
+}
