@@ -532,7 +532,7 @@ main .section.light-bg > .columns-wrapper .columns p.button-wrapper {
 main .section.light-bg .button.primary:any-link {
   border-color: #f06418;
   background-color: #f06418;
-  color: #fff;
+  color: #101b15;
 }
 
 main .section.light-bg .button.secondary:any-link {
