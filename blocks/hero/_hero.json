@@ -36,9 +36,16 @@
         },
         {
           "component": "text",
+          "valueType": "string",
+          "name": "eyebrow",
+          "label": "Eyebrow",
+          "value": ""
+        },
+        {
+          "component": "text",
           "name": "text",
           "value": "",
-          "label": "Text",
+          "label": "Title",
           "valueType": "string"
         },
         {
@@ -53,6 +60,13 @@
           "valueType": "string",
           "name": "primaryCtaLabel",
           "label": "Primary CTA Label",
+          "value": ""
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "secondaryCtaLabel",
+          "label": "Secondary CTA Label",
           "value": ""
         }
       ]
