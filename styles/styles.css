@@ -521,6 +521,24 @@ main .section.light-bg .button.secondary:any-link {
   color: #0c362a;
 }
 
+@media (width < 600px) {
+  main .section.light-bg > .columns-wrapper .columns p.button-wrapper {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin: 0.5rem 0;
+  }
+
+  main .section.light-bg > .columns-wrapper .columns p.button-wrapper a.button:any-link {
+    max-width: 100%;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.8rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+}
+
 main .section.hero-container {
   margin-bottom: 0;
 }
