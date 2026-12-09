@@ -338,47 +338,47 @@ main > .section:first-of-type {
 
 /* section metadata */
 main .section.light,
-main .section.highlight {
+main .section.featured-section {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
 }
 
-/* Destination intro variant */
-main > .section.destination {
+/* Featured content variant */
+main > .section.featured-content {
   margin: 0;
   padding: 2rem 0 1.5rem;
   background-color: #101b15;
   color: #f5f1e9;
 }
 
-main > .section.destination > .default-content-wrapper {
+main > .section.featured-content > .default-content-wrapper {
   max-width: 48rem;
   margin: 0 auto;
   text-align: center;
 }
 
-/* Section: Explore Region */
-main>.section.explore-region {
+/* Intro section */
+main > .section.intro-section {
   display: flex;
   flex-direction: column;
   margin: 0;
   background-color: #f3efe8;
 }
 
-.section.explore-region .columns h2,
-.section.explore-region .columns h3 {
+.section.intro-section .columns h2,
+.section.intro-section .columns h3 {
   margin-top: 0;
   color: #171a17;
   line-height: 1.1;
 }
 
-.section.explore-region .columns p {
+.section.intro-section .columns p {
   color: #514d47;
   line-height: 1.6;
 }
 
-main>.section.explore-region>.default-content-wrapper {
+main > .section.intro-section > .default-content-wrapper {
   box-sizing: border-box;
   width: 100%;
   max-width: none;
@@ -388,7 +388,7 @@ main>.section.explore-region>.default-content-wrapper {
   text-align: center;
 }
 
-main>.section.explore-region>.default-content-wrapper h2 {
+main > .section.intro-section > .default-content-wrapper h2 {
   margin: 0 0 0.75rem;
   color: #17231c;
   font-size: clamp(1.75rem, 7vw, 2.5rem);
@@ -396,7 +396,7 @@ main>.section.explore-region>.default-content-wrapper h2 {
   text-transform: uppercase;
 }
 
-main>.section.explore-region>.default-content-wrapper p {
+main > .section.intro-section > .default-content-wrapper p {
   max-width: 48rem;
   margin: 0 auto;
   color: #30271f;
@@ -404,7 +404,7 @@ main>.section.explore-region>.default-content-wrapper p {
   line-height: 1.55;
 }
 
-main>.section.explore-region>.columns-wrapper {
+main > .section.intro-section > .columns-wrapper {
   box-sizing: border-box;
   width: 100%;
   max-width: 1160px;
@@ -412,23 +412,23 @@ main>.section.explore-region>.columns-wrapper {
   padding: 2rem 1.25rem;
 }
 
-.section.explore-region .columns>div {
+.section.intro-section .columns>div {
   display: flex;
   flex-direction: column;
   align-items: stretch;
   gap: 1.5rem;
 }
 
-.section.explore-region .columns>div>div {
+.section.intro-section .columns>div>div {
   flex: 1 1 0;
   order: 1;
 }
 
-.section.explore-region .columns>div>.columns-img-col {
+.section.intro-section .columns>div>.columns-img-col {
   order: 0;
 }
 
-.section.explore-region .columns-img-col img {
+.section.intro-section .columns-img-col img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -436,12 +436,12 @@ main>.section.explore-region>.columns-wrapper {
   object-fit: cover;
 }
 
-.section.explore-region .columns p.button-wrapper {
+.section.intro-section .columns p.button-wrapper {
   margin-top: 1.25rem;
   text-align: center;
 }
 
-.section.explore-region .columns a.button:any-link {
+.section.intro-section .columns a.button:any-link {
   border-color: #0c362a;
   border-radius: 999px;
   padding: 0.7rem 1.4rem;
@@ -454,22 +454,22 @@ main>.section.explore-region>.columns-wrapper {
 }
 
 @media (width >=900px) {
-  main>.section.explore-region>.default-content-wrapper {
+  main > .section.intro-section > .default-content-wrapper {
     padding: 3rem 2rem;
   }
 
-  main>.section.explore-region>.columns-wrapper {
+  main > .section.intro-section > .columns-wrapper {
     padding: 2.5rem 2rem;
   }
 
-  .section.explore-region .columns>div {
+  .section.intro-section .columns>div {
     flex-direction: row;
     align-items: center;
     gap: clamp(1.5rem, 3vw, 2.5rem);
   }
 }
 
-main > .section.cards > .default-content-wrapper {
+main > .section.card-grid > .default-content-wrapper {
   box-sizing: border-box;
   width: 100%;
   max-width: 1160px;
@@ -478,49 +478,49 @@ main > .section.cards > .default-content-wrapper {
   text-align: left;
 }
 
-/* Section 1: Permits & Logistics - select Dark BG in the UE */
-main .section.dark-bg:not(.cards) {
+/* Section 1: Permits & Logistics - select Dark Theme in the UE */
+main .section.dark-theme:not(.card-grid) {
   margin: 0;
   padding: 2rem 0;
   background-color: #101b15;
   color: #f5f1e9;
 }
 
-/* Section 2: Regional Editors - select Light BG in the UE */
-main .section.light-bg {
+/* Section 2: Regional Editors - select Light Theme in the UE */
+main .section.light-theme {
   margin: 0;
   padding: 2rem 0;
   background-color: #f3efe8;
   color: #17231c;
 }
 
-main .section.light-bg > .default-content-wrapper {
+main .section.light-theme > .default-content-wrapper {
   max-width: 48rem;
   margin: 0 auto;
   text-align: left;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper,
-main > .section.cards.planning > .default-content-wrapper {
+main > .section.card-grid.dark-theme > .default-content-wrapper,
+main > .section.card-grid.multi-column-layout > .default-content-wrapper {
   text-align: left;
 }
 
-main .section.light-bg > .default-content-wrapper a:not(.button):any-link,
-main .section.light-bg > .columns-wrapper a:not(.button):any-link {
+main .section.light-theme > .default-content-wrapper a:not(.button):any-link,
+main .section.light-theme > .columns-wrapper a:not(.button):any-link {
   color: #0c362a;
 }
 
-main .section.dark-bg:not(.cards, .planning, .destination) > .default-content-wrapper {
+main .section.dark-theme:not(.card-grid, .multi-column-layout, .featured-content) > .default-content-wrapper {
   max-width: 48rem;
   margin: 0 auto;
   text-align: left;
 }
 
-main .section.light-bg > .columns-wrapper .columns {
+main .section.light-theme > .columns-wrapper .columns {
   text-align: center;
 }
 
-main .section.light-bg > .columns-wrapper .columns p.button-wrapper {
+main .section.light-theme > .columns-wrapper .columns p.button-wrapper {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -529,27 +529,27 @@ main .section.light-bg > .columns-wrapper .columns p.button-wrapper {
   gap: 0.75rem;
 }
 
-main .section.light-bg .button.primary:any-link {
+main .section.light-theme .button.primary:any-link {
   border-color: #f06418;
   background-color: #f06418;
   color: #101b15;
 }
 
-main .section.light-bg .button.secondary:any-link {
+main .section.light-theme .button.secondary:any-link {
   border-color: #0c362a;
   background-color: transparent;
   color: #0c362a;
 }
 
 @media (width < 600px) {
-  main .section.light-bg > .columns-wrapper .columns p.button-wrapper {
+  main .section.light-theme > .columns-wrapper .columns p.button-wrapper {
     display: flex;
     width: 100%;
     justify-content: center;
     margin: 0.5rem 0;
   }
 
-  main .section.light-bg > .columns-wrapper .columns p.button-wrapper a.button:any-link {
+  main .section.light-theme > .columns-wrapper .columns p.button-wrapper a.button:any-link {
     max-width: 100%;
     padding: 0.55rem 0.85rem;
     font-size: 0.8rem;
@@ -563,8 +563,8 @@ main .section.hero-container {
   margin-bottom: 0;
 }
 
-/* Section 3: Destination Briefing and Planning by Season - select Cards + Dark BG in the UE */
-main > .section.cards {
+/* Section 3: Destination Briefing and Planning by Season */
+main > .section.card-grid {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
@@ -573,7 +573,7 @@ main > .section.cards {
   background-color: #f3efe8;
 }
 
-main > .section.cards > .default-content-wrapper h2 {
+main > .section.card-grid > .default-content-wrapper h2 {
   margin: 0;
   color: #17231c;
   font-size: clamp(1.75rem, 5vw, 2.75rem);
@@ -581,7 +581,7 @@ main > .section.cards > .default-content-wrapper h2 {
   text-wrap: balance;
 }
 
-main > .section.cards > .default-content-wrapper h2::after,
+main > .section.card-grid > .default-content-wrapper h2::after,
 main > .section.cards-container > .default-content-wrapper h2::after {
   display: block;
   width: 3.5rem;
@@ -592,7 +592,7 @@ main > .section.cards-container > .default-content-wrapper h2::after {
   content: "";
 }
 
-main > .section.cards > .cards-wrapper {
+main > .section.card-grid > .cards-wrapper {
   box-sizing: border-box;
   width: 100%;
   max-width: 1160px;
@@ -600,76 +600,76 @@ main > .section.cards > .cards-wrapper {
   padding: 0 1.25rem;
 }
 
-main > .section.cards.dark-bg,
-main > .section.cards.planning {
+main > .section.card-grid.dark-theme,
+main > .section.card-grid.multi-column-layout {
   background-color: #101b15;
   color: #f5f1e9;
 }
 
-main > .section.cards.dark-bg > .cards-wrapper,
-main > .section.cards.planning > .cards-wrapper {
+main > .section.card-grid.dark-theme > .cards-wrapper,
+main > .section.card-grid.multi-column-layout > .cards-wrapper {
   text-align: left;
 }
 
-main > .section.cards.dark-bg .cards > ul,
-main > .section.cards.planning .cards > ul {
+main > .section.card-grid.dark-theme .cards > ul,
+main > .section.card-grid.multi-column-layout .cards > ul {
   justify-content: flex-start;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper h2,
-main > .section.cards.planning > .default-content-wrapper h2 {
+main > .section.card-grid.dark-theme > .default-content-wrapper h2,
+main > .section.card-grid.multi-column-layout > .default-content-wrapper h2 {
   color: #f5f1e9;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper h3,
-main > .section.cards.planning > .default-content-wrapper h3 {
+main > .section.card-grid.dark-theme > .default-content-wrapper h3,
+main > .section.card-grid.multi-column-layout > .default-content-wrapper h3 {
   text-align: left;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper p,
-main > .section.cards.planning > .default-content-wrapper p {
+main > .section.card-grid.dark-theme > .default-content-wrapper p,
+main > .section.card-grid.multi-column-layout > .default-content-wrapper p {
   color: #d3d8d1;
 }
 
-main > .section.cards.dark-bg > .default-content-wrapper a.button.primary:any-link,
-main > .section.cards.planning > .default-content-wrapper a.button.primary:any-link {
+main > .section.card-grid.dark-theme > .default-content-wrapper a.button.primary:any-link,
+main > .section.card-grid.multi-column-layout > .default-content-wrapper a.button.primary:any-link {
   border-color: #f5f1e9;
   background-color: #f5f1e9;
   color: #101b15;
 }
 
-main > .section.dark-bg .cards > ul > li,
-main > .section.planning .cards > ul > li {
+main > .section.dark-theme .cards > ul > li,
+main > .section.multi-column-layout .cards > ul > li {
   border-color: #2b3c31;
   background-color: #17251e;
   box-shadow: none;
 }
 
-main > .section.dark-bg .cards .cards-card-body > p,
-main > .section.planning .cards .cards-card-body > p {
+main > .section.dark-theme .cards .cards-card-body > p,
+main > .section.multi-column-layout .cards .cards-card-body > p {
   color: #d3d8d1;
 }
 
-main > .section.dark-bg .cards .cards-card-body h3,
-main > .section.dark-bg .cards .cards-card-body h4,
-main > .section.planning .cards .cards-card-body h3,
-main > .section.planning .cards .cards-card-body h4 {
+main > .section.dark-theme .cards .cards-card-body h3,
+main > .section.dark-theme .cards .cards-card-body h4,
+main > .section.multi-column-layout .cards .cards-card-body h3,
+main > .section.multi-column-layout .cards .cards-card-body h4 {
   color: #f5f1e9;
 }
 
-main > .section.dark-bg .cards .cards-card-body a:any-link,
-main > .section.planning .cards .cards-card-body a:any-link {
+main > .section.dark-theme .cards .cards-card-body a:any-link,
+main > .section.multi-column-layout .cards .cards-card-body a:any-link {
   border-color: #f06418;
   background-color: #f06418;
   color: #101b15;
 }
 
-main .section.dark-bg:not(.cards) > .default-content-wrapper a:not(.button):any-link,
-main .section.dark-bg:not(.cards) > .columns-wrapper a:not(.button):any-link {
+main .section.dark-theme:not(.card-grid) > .default-content-wrapper a:not(.button):any-link,
+main .section.dark-theme:not(.card-grid) > .columns-wrapper a:not(.button):any-link {
   color: #ffc27a;
 }
 
-main > .section.destination > .default-content-wrapper p.button-wrapper a.button:any-link {
+main > .section.featured-content > .default-content-wrapper p.button-wrapper a.button:any-link {
   border-color: #f5f1e9;
   background-color: #f5f1e9;
   color: #101b15;
@@ -681,8 +681,8 @@ main > .section.destination > .default-content-wrapper p.button-wrapper a.button
     transform 180ms ease;
 }
 
-main > .section.destination > .default-content-wrapper p.button-wrapper a.button:hover,
-main > .section.destination > .default-content-wrapper p.button-wrapper a.button:focus-visible {
+main > .section.featured-content > .default-content-wrapper p.button-wrapper a.button:hover,
+main > .section.featured-content > .default-content-wrapper p.button-wrapper a.button:focus-visible {
   transform: translateY(-2px);
   border-color: #f06418;
   background-color: #f06418;
@@ -692,19 +692,19 @@ main > .section.destination > .default-content-wrapper p.button-wrapper a.button
 }
 
 @media (prefers-reduced-motion: reduce) {
-  main > .section.destination > .default-content-wrapper p.button-wrapper a.button:any-link {
+  main > .section.featured-content > .default-content-wrapper p.button-wrapper a.button:any-link {
     transition: none;
   }
 
-  main > .section.destination > .default-content-wrapper p.button-wrapper a.button:hover,
-  main > .section.destination > .default-content-wrapper p.button-wrapper a.button:focus-visible {
+  main > .section.featured-content > .default-content-wrapper p.button-wrapper a.button:hover,
+  main > .section.featured-content > .default-content-wrapper p.button-wrapper a.button:focus-visible {
     transform: none;
   }
 }
 
 @media (width >= 900px) {
-  main .section.dark-bg,
-  main .section.light-bg {
+  main .section.dark-theme,
+  main .section.light-theme {
     padding: 3rem 0;
   }
 }

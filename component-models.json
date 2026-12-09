@@ -134,36 +134,36 @@
         "label": "Style",
         "options": [
           {
-            "name": "Highlight",
-            "value": "highlight"
+            "name": "Featured Section",
+            "value": "featured-section"
           },
           {
-            "name": "Explore Region",
-            "value": "explore-region"
+            "name": "Intro Section",
+            "value": "intro-section"
           },
           {
-            "name": "Cards",
-            "value": "cards"
+            "name": "Card Grid",
+            "value": "card-grid"
           },
           {
-            "name": "Dark BG",
-            "value": "dark-bg"
+            "name": "Dark Theme",
+            "value": "dark-theme"
           },
           {
-            "name": "Light BG",
-            "value": "light-bg"
+            "name": "Light Theme",
+            "value": "light-theme"
           },
           {
-            "name": "Regional",
-            "value": "regional"
+            "name": "Content Section",
+            "value": "content-section"
           },
           {
-            "name": "Destination",
-            "value": "destination"
+            "name": "Featured Content",
+            "value": "featured-content"
           },
           {
-            "name": "Planning",
-            "value": "planning"
+            "name": "Multi-Column Layout",
+            "value": "multi-column-layout"
           }
         ]
       }
